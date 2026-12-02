@@ -1,0 +1,30 @@
+Lab Notebook — Third-party components
+
+This software is independently created and is not an Apple product.
+The visual style draws on familiar light desktop calendar conventions.
+No Apple assets, logos or proprietary fonts are bundled.
+
+Python 3.12.9 — Python Software Foundation License
+https://www.python.org/psf/license/
+Python license text is included in licenses/PYTHON-LICENSE.txt.
+
+Tcl/Tk 8.6 — Tcl/Tk BSD-style license
+https://www.tcl-lang.org/software/tcltk/license.html
+The license text is included when provided by the build environment.
+
+SQLite — Public domain
+https://www.sqlite.org/copyright.html
+
+lunar-python 1.4.9 — MIT License
+Copyright (c) 2020 6tail
+https://github.com/6tail/lunar-python
+License text is included in licenses/lunar-python-LICENSE.txt.
+
+PyInstaller 6.22.3 — GPL-2.0-or-later with the PyInstaller bootloader exception
+https://pyinstaller.org/en/stable/license.html
+The exception permits distributing a bundled executable under the application's
+own terms. PyInstaller is used as a build tool; its bootloader is bundled.
+License text is included in licenses/PyInstaller-LICENSE.txt.
+
+Pillow 13.0.0 is used only at build time to generate the application icon.
+It is not imported by the application runtime.
