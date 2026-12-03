@@ -2,7 +2,7 @@
 
 Windows 离线实验日历与实验记录软件。按日期安排实验，记录过程、结论和注意事项。
 
-**[下载 Windows 免安装版 v1.5.0](https://github.com/JadeVKing/Lab-Notebook/releases/download/v1.5.0/Lab-Notebook-v1.5.0-Windows-x64.zip)** · [所有版本](https://github.com/JadeVKing/Lab-Notebook/releases) · [使用说明](使用说明.txt)
+**[下载 Windows 免安装版 v1.6.0](https://github.com/JadeVKing/Lab-Notebook/releases/download/v1.6.0/Lab-Notebook-v1.6.0-Windows-x64.zip)** · [所有版本](https://github.com/JadeVKing/Lab-Notebook/releases) · [使用说明](使用说明.txt)
 
 ## 开始使用
 
@@ -17,12 +17,13 @@ Windows 离线实验日历与实验记录软件。按日期安排实验，记录
 - 日历与全部实验视图，同一天可记录多条实验，支持搜索和状态筛选。
 - 实验内容、实验结论与注意事项分别填写，保存后可继续补充。
 - 富文本编辑、可增删行列的表格、自定义孔板规格与板数、孔位标签及颜色。
-- 从 Excel 粘贴表格或孔板标签，支持撤销与重做。
+- 表格与孔板工具默认收起；拖动调整表格行高、列宽，尺寸随记录保存。
+- Shift 点击或拖动选择连续单元格，复制选区并与 Excel / WPS 互通，支持撤销与重做。
 - 复制单条或整天实验，选择目标日期后粘贴，可连续安排多个重复实验日。
 - 一键切换计划中、进行中、已完成；明日实验预告与日期红点。
 - 默认每天 08:30 提醒当天未完成实验，可修改时间，当天稍晚启动会补提醒。
 - 导出 Markdown 实验记录册、CSV 和 JSON 备份。
-- 软件内检查新版本、自动下载并校验，一键更新并重启。
+- 启动时检查新版，每个新版本仅提醒一次；软件内自动下载校验，一键更新并重启。
 
 早间提醒在软件运行时执行，关闭软件后不执行后台提醒。
 
