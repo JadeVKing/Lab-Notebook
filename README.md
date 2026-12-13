@@ -2,7 +2,7 @@
 
 Windows 离线实验日历与实验记录软件。按日期安排实验，记录过程、结论和注意事项。
 
-**[下载 Windows 免安装版 v1.6.0](https://github.com/JadeVKing/Lab-Notebook/releases/download/v1.6.0/Lab-Notebook-v1.6.0-Windows-x64.zip)** · [所有版本](https://github.com/JadeVKing/Lab-Notebook/releases) · [使用说明](使用说明.txt)
+**[下载 Windows 免安装版 v1.7.0](https://github.com/JadeVKing/Lab-Notebook/releases/download/v1.7.0/Lab-Notebook-v1.7.0-Windows-x64.zip)** · [所有版本](https://github.com/JadeVKing/Lab-Notebook/releases) · [使用说明](使用说明.txt)
 
 ## 开始使用
 
@@ -11,6 +11,13 @@ Windows 离线实验日历与实验记录软件。按日期安排实验，记录
 3. 选择日期并新增实验，填写后点击「保存实验」或按 Ctrl+Enter。
 
 适用 Windows 10/11 64 位。首次启动需要等待几秒钟。
+
+## 快速上手
+
+- 停在日历日期上预览安排，右键复制整天实验，双击日期新建。
+- 按 Ctrl+K 搜索实验或输入日期跳转。按 F11 进入专注书写，Ctrl+Enter 保存。
+- 从左侧「待补结论」继续写结果。已完成且结论留空的实验会自动出现在这里。
+- 已有 v1.5.0 或 v1.6.0 的用户可直接打开「软件更新」，下载并校验后选择「更新并重启」。
 
 ## 主要功能
 
@@ -30,7 +37,7 @@ Windows 离线实验日历与实验记录软件。按日期安排实验，记录
 ## 记录与备份
 
 记录保存在当前 Windows 用户的 `%LOCALAPPDATA%\LabCalendar` 中。
-在软件左侧点击「打开数据文件夹」可查看实际位置。
+在左侧「数据与备份」中点击「打开数据文件夹」可查看实际位置。
 
 更换程序文件不会清空已有记录。升级前请保存并关闭旧版，再打开新版。
 换电脑时请在原电脑导出 JSON 备份，在新电脑导入；仅复制 EXE 不携带实验记录。
